@@ -1,0 +1,30 @@
+# Git
+.git
+.gitignore
+.gitattributes
+.gitmodules
+.github
+
+# Documentation
+doc
+CONTRIBUTING.md
+SECURITY.md
+README.md
+INSTALL.txt
+UPDATE
+DEPLOY-EASYPANEL.md
+
+# Dev/test
+*.md
+!DEPLOY-EASYPANEL.md
+
+# Composer phar (already have composer in build stage)
+functions/composer.phar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+db/bkp
+db/legacy
