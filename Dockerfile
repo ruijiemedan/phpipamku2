@@ -7,7 +7,6 @@ LABEL description="phpipam - IP Address Management"
 RUN apt-get update && apt-get install -y \
     libldap2-dev \
     libgmp-dev \
-    libpcre3-dev \
     libsqlite3-dev \
     fping \
     iputils-ping \
